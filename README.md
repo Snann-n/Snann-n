@@ -1,63 +1,32 @@
-# 👋 Hi, I’m Muhammed Sinan
+# Muhammed Sinan
 
-🔐 **Aspiring Cybersecurity Researcher | Red Teaming Enthusiast**
+**Cybersecurity researcher building offensive web and CTF tooling, local AI systems, and practical Windows/Linux utilities.**
 
----
+Web Security · Bug Bounty · CTF Tooling · Local AI Systems · Windows/Linux Internals
 
-## 🚀 About Me  
-I’m a cybersecurity student focused on building a strong foundation in offensive security. I actively learn through hands-on labs, real-world simulations, and by developing tools that reflect practical security workflows.
+## Featured Projects
 
----
+| Project | What it does |
+| --- | --- |
+| [AmbySync](https://github.com/Snann-n/AmbySync) | Windows screen-to-RGB ambilight engine using DXGI, native ASUS Aura/EVision HID, and the OpenRGB SDK. |
+| [FORENSIC-X](https://github.com/Snann-n/FORENSIC-X) | Modular digital forensics and AI-assisted analysis platform. |
+| [persistencechecker](https://github.com/Snann-n/persistencechecker) | Utility for auditing persistence mechanisms on a host. |
+| **CTF Arsenal** | A growing collection of tools and workflows for hands-on CTF work. |
+| **Local AI Orchestration** | Experimenting with local model workflows using ZEUS Office and Ollama. |
 
-## 🧠 Currently Learning
-- 🌐 Web Application Penetration Testing  
-- 🖧 Networking Fundamentals  
-- 🐧 Linux for Security  
-- 💻 Machine Pentesting & Vulnerability Analysis  
+## Focus Areas & Stack
 
----
+- **Security:** Web application testing, bug bounty research, digital forensics, CTFs
+- **Systems:** Windows internals, Win32, HID, Linux
+- **Tools & development:** Python, Burp Suite, Wireshark, Docker, Starlette, FastAPI
+- **Local AI:** Ollama and local LLM workflows
 
-## ⚙️ Hands-on Practice
-- 🧪 TryHackMe | Hack The Box | PortSwigger Labs  
-- 🖥️ Virtual lab environments for attack & defense simulations  
+## GitHub
 
----
+![GitHub stats for Snann-n](https://github-readme-stats.vercel.app/api?username=Snann-n&show_icons=true&hide_title=true&hide_border=true)
 
-## 🛠️ Skills & Tools
-- 🔍 Nmap (Scanning & Enumeration)  
-- 🐧 Linux Basics  
-- 🌐 Networking Concepts  
-- 🧰 Learning Burp Suite  
+![Top languages for Snann-n](https://github-readme-stats.vercel.app/api/top-langs/?username=Snann-n&layout=compact&hide_border=true)
 
----
+## Contact
 
-## 🧰 Projects
-- ⚡ Building small cybersecurity tools and scripts  
-- 🧠 Developing **FORENSIC X** — a modular, all-in-one cybersecurity & digital forensics platform  
-
-### 🔬 FORENSIC X (In Progress)
-- 🧩 Modular Python-based architecture  
-- 🤖 AI-assisted analysis (local/offline models)  
-- 📡 System & network monitoring  
-- 🧪 Integrated forensic & pentesting tools  
-- 📊 Case management & investigation workflow  
-
----
-
-## 🎯 Goal
-To become a skilled **Red Teamer**, capable of identifying vulnerabilities and understanding attacker methodologies in real-world environments.
-
----
-
-## 💬 Interests
-Web Security • Bug Bounty • OSINT • Ethical Hacking • Digital Forensics  
-
----
-
-## 📫 Contact
-✉️ sinansinu6573.6484@gmail.com  
-
----
-
-## ✨ Motto  
-> Learn, Break, Improve.
+[sinansinu6573.6484@gmail.com](mailto:sinansinu6573.6484@gmail.com)
