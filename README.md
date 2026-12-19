@@ -11,8 +11,9 @@ Web Security · Bug Bounty · CTF Tooling · Local AI Systems · Windows/Linux I
 | [AmbySync](https://github.com/Snann-n/AmbySync) | Windows screen-to-RGB ambilight engine using DXGI, native ASUS Aura/EVision HID, and the OpenRGB SDK. |
 | [FORENSIC-X](https://github.com/Snann-n/FORENSIC-X) | Modular digital forensics and AI-assisted analysis platform. |
 | [persistencechecker](https://github.com/Snann-n/persistencechecker) | Utility for auditing persistence mechanisms on a host. |
-| **CTF Arsenal** | A growing collection of tools and workflows for hands-on CTF work. |
-| **Local AI Orchestration** | Experimenting with local model workflows using ZEUS Office and Ollama. |
+| [ctf-arsenal](https://github.com/Snann-n/ctf-arsenal) | Multi-domain CTF toolkit, solver pipelines, and automated vulnerability knowledge base. |
+| [zeus-office](https://github.com/Snann-n/zeus-office) | Local-first multi-agent AI orchestrator with a pixel-art office, 0-token CTF writeup digester, and remote ZEUS integration. |
+| [ctf-platform](https://github.com/Snann-n/ctf-platform) | Marvel/Quantum-themed CTF tournament platform with scoreboard, admin panel, and rate-limited submissions. |
 
 ## Focus Areas & Stack
 
